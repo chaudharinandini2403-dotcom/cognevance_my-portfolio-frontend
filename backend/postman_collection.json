@@ -1,0 +1,124 @@
+{
+  "info": {
+    "name": "Portfolio Backend Security & API Test Collection",
+    "_postman_id": "portfolio-api-day15-collection",
+    "description": "Postman Test Collection for Day 15 Backend Testing & Security verification.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Test GET /api/health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "health"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Test POST /api/contact (Valid Submission)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sarah Connor\",\n  \"email\": \"sarah@cyberdyne.org\",\n  \"subject\": \"Security Audit Inquiry\",\n  \"message\": \"This is a valid test message with more than twenty characters.\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/contact",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "contact"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Test POST /api/contact (Missing Fields)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/contact",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "contact"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Test POST /api/contact (Invalid Email)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"not-a-valid-email\",\n  \"subject\": \"Valid Subject\",\n  \"message\": \"This is a valid test message with more than twenty characters.\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/contact",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "contact"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5. Test POST /api/contact (SQL Injection Attack Payload)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Admin' OR '1'='1\",\n  \"email\": \"admin@example.com\",\n  \"subject\": \"'; DROP TABLE contact_messages; --\",\n  \"message\": \"SQL injection test: ' UNION SELECT null, null, null, null -- with 20+ chars.\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/contact",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "contact"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "6. Test 404 Route Not Found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/invalid-route",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "invalid-route"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
