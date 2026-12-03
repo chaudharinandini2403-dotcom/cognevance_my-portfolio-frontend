@@ -126,7 +126,7 @@ export default function About() {
                   color: '#D6A85F'
                 }}
               >
-                &mdash; Alex Morgan, Master of Computer Applications
+                &mdash; Nayana Chaudhari, Master of Computer Applications
               </cite>
             </blockquote>
 

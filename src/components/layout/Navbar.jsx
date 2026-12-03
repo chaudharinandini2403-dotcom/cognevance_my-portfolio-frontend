@@ -134,7 +134,7 @@ export default function Navbar() {
     // Resume download handler - triggers real download of resume.pdf
     const link = document.createElement('a');
     link.href = '/resume.pdf';
-    link.download = 'Alex_Morgan_Resume.pdf';
+    link.download = 'Nayana_Chaudhari_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -152,7 +152,7 @@ export default function Navbar() {
             aria-label="Portfolio Home"
           >
             <div className="navbar-logo-icon" style={{ background: 'linear-gradient(135deg,#D6A85F,#C39247)', borderRadius: '6px', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '36px', height: '36px', flexShrink: 0 }}>
-              <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '0.95rem', color: '#071311', letterSpacing: '-0.02em' }}>AM</span>
+              <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '0.95rem', color: '#071311', letterSpacing: '-0.02em' }}>NC</span>
             </div>
             <div className="navbar-brand-text">
               <span className="brand-name" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, letterSpacing: '0.08em', fontSize: '0.9rem' }}>THE DIGITAL</span>
@@ -254,7 +254,7 @@ export default function Navbar() {
                     <Code2 size={18} />
                   </div>
                   <div className="navbar-brand-text">
-                    <span className="brand-name">Alex</span>
+                    <span className="brand-name">Nayana</span>
                     <span className="brand-dot">.</span>
                     <span className="brand-role">Dev</span>
                   </div>

@@ -56,7 +56,7 @@ export const submitContactMessage = async (formData) => {
       if (error.code === 'ECONNABORTED') {
         errorMessage = 'The request timed out. Please try again.';
       } else if (!error.response) {
-        errorMessage = 'Unable to reach the server. Please verify your connection or email directly at alex.morgan.dev@example.com.';
+        errorMessage = 'Unable to reach the server. Please verify your connection or email directly at nayana.chaudhari.dev@example.com.';
       } else if (error.response?.status === 429) {
         errorMessage = 'Too many requests. Please wait a few minutes before submitting again.';
       } else {

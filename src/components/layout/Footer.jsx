@@ -114,7 +114,7 @@ export default function Footer() {
                 <div className="footer-logo-icon">
                   <Code2 size={18} />
                 </div>
-                <span className="footer-logo-name">Alex<span className="footer-logo-dot">.</span>Dev</span>
+                <span className="footer-logo-name">Nayana<span className="footer-logo-dot">.</span>Dev</span>
               </div>
 
               <p className="footer-tagline">
@@ -143,7 +143,7 @@ export default function Footer() {
                   <LinkedInIcon size={18} />
                 </a>
                 <a
-                  href="mailto:alex.morgan.dev@example.com"
+                  href="mailto:nayana.chaudhari.dev@example.com"
                   className="footer-social-link"
                   aria-label="Send email"
                 >
@@ -178,9 +178,9 @@ export default function Footer() {
               <h4 className="footer-col-title">Get In Touch</h4>
 
               <div className="footer-contact-items">
-                <a href="mailto:alex.morgan.dev@example.com" className="footer-contact-item">
+                <a href="mailto:nayana.chaudhari.dev@example.com" className="footer-contact-item">
                   <Mail size={15} className="footer-contact-icon" />
-                  <span>alex.morgan.dev@example.com</span>
+                  <span>nayana.chaudhari.dev@example.com</span>
                 </a>
               </div>
 
@@ -208,7 +208,7 @@ export default function Footer() {
           <div className="footer-bottom-bar">
             <p className="footer-copyright">
               © {year}{' '}
-              <strong>Alex Morgan</strong>. Built with{' '}
+              <strong>Nayana Chaudhari</strong>. Built with{' '}
               <Heart size={12} className="footer-heart-icon" aria-label="love" />{' '}
               using React &amp; Node.js.
             </p>

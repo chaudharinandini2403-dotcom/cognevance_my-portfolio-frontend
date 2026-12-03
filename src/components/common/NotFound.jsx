@@ -28,7 +28,7 @@ export default function NotFound({ onNavigateHome }) {
   const handleDownloadResume = () => {
     const link = document.createElement('a');
     link.href = '/resume.pdf';
-    link.download = 'Alex_Morgan_Resume.pdf';
+    link.download = 'Nayana_Chaudhari_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -196,10 +196,10 @@ export default function NotFound({ onNavigateHome }) {
             </button>
             <span>•</span>
             <a 
-              href="mailto:alex.morgan.dev@example.com"
+              href="mailto:nayana.chaudhari.dev@example.com"
               style={{ color: 'var(--text-main, #F4EFE6)', textDecoration: 'none' }}
             >
-              alex.morgan.dev@example.com
+              nayana.chaudhari.dev@example.com
             </a>
           </div>
         </motion.div>

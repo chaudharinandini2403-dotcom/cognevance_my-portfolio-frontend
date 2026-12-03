@@ -21,7 +21,7 @@ const FIELD_RULES = {
 };
 
 const FIELD_META = [
-  { name: 'name',    label: 'Full Name',       type: 'text',     placeholder: 'e.g. Alex Morgan' },
+  { name: 'name',    label: 'Full Name',       type: 'text',     placeholder: 'e.g. Nayana Chaudhari' },
   { name: 'email',   label: 'Email Address',   type: 'email',    placeholder: 'you@domain.com' },
   { name: 'subject', label: 'Subject',         type: 'text',     placeholder: 'How can I help?' },
 ];
@@ -208,7 +208,7 @@ export default function ContactForm() {
                     Email
                   </div>
                   <div style={{ color: '#F4EFE6', fontSize: '0.9rem', fontFamily: 'var(--font-mono)' }}>
-                    alex.morgan.dev@example.com
+                    nayana.chaudhari.dev@example.com
                   </div>
                 </div>
               </div>

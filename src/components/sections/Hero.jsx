@@ -47,7 +47,7 @@ export default function Hero() {
   const handleDownloadResume = () => {
     const link = document.createElement('a');
     link.href = '/resume.pdf';
-    link.download = 'Alex_Morgan_Atelier_Resume.pdf';
+    link.download = 'Nayana_Chaudhari_Atelier_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -147,7 +147,7 @@ export default function Hero() {
                 letterSpacing: '-0.02em'
               }}
             >
-              ALEX <br />
+              NAYANA <br />
               <span 
                 style={{
                   background: 'linear-gradient(135deg, #F4EFE6 0%, #D6A85F 70%, #C39247 100%)',
@@ -156,7 +156,7 @@ export default function Hero() {
                   display: 'inline-block'
                 }}
               >
-                MORGAN
+                CHAUDHARI
               </span>
             </h1>
 
@@ -287,7 +287,7 @@ export default function Hero() {
               >
                 <img 
                   src="/profile-avatar.svg" 
-                  alt="Alex Morgan - Software Engineer & Full-Stack Architect" 
+                  alt="Nayana Chaudhari - Software Engineer & Full-Stack Architect" 
                   style={{
                     width: '100%',
                     height: '100%',
@@ -323,7 +323,7 @@ export default function Hero() {
                 >
                   <div>
                     <span style={{ fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: '#D6A85F', fontWeight: 600 }}>Atelier Studio</span>
-                    <h3 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: '1rem', color: '#F4EFE6' }}>ALEX MORGAN</h3>
+                    <h3 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: '1rem', color: '#F4EFE6' }}>NAYANA CHAUDHARI</h3>
                   </div>
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: '#E8DDCB' }}>№ 01</span>
                 </div>

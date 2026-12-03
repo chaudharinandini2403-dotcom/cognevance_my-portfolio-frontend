@@ -9,15 +9,17 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 218 >>
+<< /Length 286 >>
 stream
 BT
 /F1 24 Tf
 50 720 Td
-(Alex Morgan - Full Stack Developer Resume) Tj
+(Nayana Chaudhari - Full Stack Developer Resume) Tj
 0 -40 Td
 /F1 12 Tf
-(Email: alex.morgan.dev@example.com | GitHub: github.com/alexmorgan-dev) Tj
+(Email: nayana.chaudhari.dev@example.com) Tj
+0 -24 Td
+(GitHub: github.com/chaudharinandini2403-dotcom) Tj
 0 -30 Td
 (Specialties: React.js, Node.js, Express, MySQL, Scalable Architecture) Tj
 ET
@@ -32,10 +34,10 @@ xref
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000228 00000 n 
-0000000498 00000 n 
+0000000241 00000 n 
+0000000578 00000 n 
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-569
+648
 %%EOF
