@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgC6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#311042" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="pinkGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bgC6)" />
+  <rect x="25" y="25" width="750" height="510" rx="10" fill="none" stroke="url(#pinkGold)" stroke-width="2.5" />
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+  <circle cx="400" cy="110" r="38" fill="rgba(236,72,153,0.2)" />
+  <circle cx="400" cy="110" r="28" fill="none" stroke="#ec4899" stroke-width="2" />
+  <path d="M 390 120 L 400 95 L 410 120 Z" fill="#ec4899" />
+
+  <text x="400" y="180" fill="#f472b6" font-family="sans-serif" font-size="26" font-weight="bold" letter-spacing="3" text-anchor="middle">ACADEMIC EXCELLENCE AWARD</text>
+  <text x="400" y="210" fill="#94a3b8" font-family="sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">POSTGRADUATE MERIT RECOGNITION</text>
+
+  <text x="400" y="260" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Academic Distinction &amp; Performance</text>
+  <line x1="200" y1="275" x2="600" y2="275" stroke="#ec4899" stroke-width="1.5" />
+
+  <text x="400" y="320" fill="#cbd5e1" font-family="sans-serif" font-size="14" text-anchor="middle">Presented in recognition of exemplary academic performance, technical innovation,</text>
+  <text x="400" y="345" fill="#cbd5e1" font-family="sans-serif" font-size="14" text-anchor="middle">and consistent high standing across postgraduate Computer Science and MCA evaluations.</text>
+
+  <rect x="150" y="380" width="500" height="45" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" />
+  <text x="400" y="408" fill="#94a3b8" font-family="monospace" font-size="12" text-anchor="middle">AWARDED BY: [Department / University Academic Council]</text>
+
+  <line x1="160" y1="480" x2="320" y2="480" stroke="#64748b" stroke-width="1.5" />
+  <text x="240" y="500" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">Dean of Faculty</text>
+
+  <line x1="480" y1="480" x2="640" y2="480" stroke="#64748b" stroke-width="1.5" />
+  <text x="560" y="500" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">Head of Department</text>
+</svg>

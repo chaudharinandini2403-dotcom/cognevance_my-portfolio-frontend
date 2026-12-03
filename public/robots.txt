@@ -1,0 +1,6 @@
+# Allow all search engine spiders (Googlebot, Bingbot, etc.) to crawl all pages
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://alex-morgan-portfolio.vercel.app/sitemap.xml

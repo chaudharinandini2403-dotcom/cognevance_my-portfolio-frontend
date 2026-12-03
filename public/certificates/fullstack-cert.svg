@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgC2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentC2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#bgC2)" />
+  <rect x="25" y="25" width="750" height="510" rx="10" fill="none" stroke="url(#accentC2)" stroke-width="2.5" />
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+  <circle cx="400" cy="110" r="38" fill="url(#accentC2)" opacity="0.25" />
+  <circle cx="400" cy="110" r="28" fill="none" stroke="#6366f1" stroke-width="2" />
+  <text x="400" y="117" fill="#818cf8" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
+
+  <text x="400" y="180" fill="#818cf8" font-family="sans-serif" font-size="26" font-weight="bold" letter-spacing="3" text-anchor="middle">FULL STACK WEB DEVELOPMENT</text>
+  <text x="400" y="210" fill="#94a3b8" font-family="sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">CERTIFICATE OF TECHNICAL PROFICIENCY</text>
+
+  <text x="400" y="260" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="bold" text-anchor="middle">Modern React &amp; Node.js Architecture</text>
+  <line x1="200" y1="275" x2="600" y2="275" stroke="#6366f1" stroke-width="1.5" />
+
+  <text x="400" y="320" fill="#cbd5e1" font-family="sans-serif" font-size="14" text-anchor="middle">Successfully mastered full-stack application development covering client-side rendering with React,</text>
+  <text x="400" y="345" fill="#cbd5e1" font-family="sans-serif" font-size="14" text-anchor="middle">Vite build tools, server-side REST APIs with Express.js, and relational schema management.</text>
+
+  <rect x="150" y="380" width="500" height="45" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" />
+  <text x="400" y="408" fill="#94a3b8" font-family="monospace" font-size="12" text-anchor="middle">SKILLS: React 19 • Node.js • Express • REST APIs • MySQL</text>
+
+  <line x1="160" y1="480" x2="320" y2="480" stroke="#64748b" stroke-width="1.5" />
+  <text x="240" y="500" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">Course Instructor</text>
+
+  <line x1="480" y1="480" x2="640" y2="480" stroke="#64748b" stroke-width="1.5" />
+  <text x="560" y="500" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">Program Director</text>
+</svg>
